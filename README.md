@@ -1,8 +1,8 @@
 # Informatika septima
 
-Webova ucebnice informatiky pro septimu / 3. rocnik gymnazia. Kurz je zamereny na zaklady algoritmizace a programovani desky Micro:bit.
+Webová učebnice informatiky pro septimu / 3. ročník gymnázia. Kurz je zaměřený na základy algoritmizace a programování desky Micro:bit.
 
-## Lokalni spusteni
+## Lokální spuštění
 
 ```bash
 python -m venv .venv
@@ -16,11 +16,11 @@ python -m venv .venv
 .venv/bin/mkdocs build --strict
 ```
 
-Vystup se generuje do slozky `site/`.
+Výstup se generuje do složky `site/`.
 
 ## Cloudflare Pages
 
-Projekt je pripraveny pro nasazeni jako staticky MkDocs web na Cloudflare Pages.
+Projekt je připravený pro nasazení jako statický MkDocs web na Cloudflare Pages.
 
 | Nastaveni | Hodnota |
 | --- | --- |
@@ -31,4 +31,4 @@ Projekt je pripraveny pro nasazeni jako staticky MkDocs web na Cloudflare Pages.
 | Root directory | `/` |
 | Python version | `3.12` |
 
-Cloudflare Pages umi MkDocs buildovat primo z GitHub repozitare. Po propojeni projektu s repozitarem se pri kazdem pushi do vetve `main` automaticky vytvori nova produkcni verze.
+Cloudflare Pages umí MkDocs buildovat přímo z GitHub repozitáře. Po propojení projektu s repozitářem se při každém pushi do větve `main` automaticky vytvoří nová produkční verze.

@@ -1,48 +1,48 @@
-# Kapitola 6 - Svetelne a zvukove vystupy
+# Kapitola 6 - Světelné a zvukové výstupy
 
 <div class="lesson-meta">
-<strong>Doporuceny cas:</strong> 8 vyucovacich hodin<br>
-<strong>Vystup kapitoly:</strong> Zak pouzije LED matici a zvukovy vystup jako promyslenou zpetnou vazbu programu.
+<strong>Doporučený čas:</strong> 8 vyučovacích hodin<br>
+<strong>Výstup kapitoly:</strong> Žák použije LED matici a zvukový výstup jako promyšlenou zpětnou vazbu programu.
 </div>
 
 ## Motivace
 
-Vystup programu ma uzivateli rict, co se deje. Ikona, animace nebo zvuk neslouzi jen jako ozdoba. Muze potvrdit vstup, upozornit na chybu, ukazat stav nebo odlisit vysledek.
+Výstup programu má uživateli říct, co se děje. Ikona, animace nebo zvuk neslouží jen jako ozdoba. Může potvrdit vstup, upozornit na chybu, ukázat stav nebo odlišit výsledek.
 
-## Co se naucis
+## Co se naučíš
 
 - zobrazit ikonu, text a jednoduchou animaci,
-- navrhnout vlastni graficky symbol,
-- pouzit zvuk jako informaci,
-- rozlisit stavovy, varovny a vysledkovy vystup,
-- navrhnout vystup tak, aby byl pro uzivatele srozumitelny.
+- navrhnout vlastní grafický symbol,
+- použít zvuk jako informaci,
+- rozlišit stavový, varovný a výsledkový výstup,
+- navrhnout výstup tak, aby byl pro uživatele srozumitelný.
 
-## Nacrt obsahu
+## Náčrt obsahu
 
-| Vystup | K cemu se hodi |
+| Výstup | K čemu se hodí |
 | --- | --- |
-| Ikona | Rychle sdeleni stavu. |
-| Text | Kratka zprava nebo namerena hodnota. |
-| Animace | Zmena v case, odpocet, prubeh. |
-| Ton | Potvrzeni, varovani, signal. |
-| Kombinace vystupu | Situace, kdy obrazek sam nestaci. |
+| Ikona | Rychlé sdělení stavu. |
+| Text | Krátká zpráva nebo naměřená hodnota. |
+| Animace | Změna v čase, odpočet, průběh. |
+| Tón | Potvrzení, varování, signál. |
+| Kombinace výstupů | Situace, kdy obrázek sám nestačí. |
 
-## Prakticky ukol
+## Praktický úkol
 
-Vytvor signalizacni program pro skolni batoh. Po zatreseni zobrazi varovani a prehraje kratky zvuk. Po stisku tlacitka potvrdi, ze je vse v poradku.
+Vytvoř signalizační program pro školní batoh. Po zatřesení zobrazí varování a přehraje krátký zvuk. Po stisku tlačítka potvrdí, že je vše v pořádku.
 
-## Tahak
+## Tahák
 
-Dobry vystup je citelny, primereny a odpovida situaci. Pokud program pipa porad, uzivatel mu brzy prestane venovat pozornost.
+Dobrý výstup je čitelný, přiměřený a odpovídá situaci. Pokud program pípá pořád, uživatel mu brzy přestane věnovat pozornost.
 
-## Co uz umim
+## Co už umím
 
-- Umim pouzit LED matici pro srozumitelnou informaci.
-- Umim pridat zvukovy signal.
-- Umim vysvetlit, proc jsem zvolil konkretni vystup.
+- Umím použít LED matici pro srozumitelnou informaci.
+- Umím přidat zvukový signál.
+- Umím vysvětlit, proč jsem zvolil konkrétní výstup.
 
-## Navaznost na SVP
+## Návaznost na ŠVP
 
-- Ovladá svetelne a zvukove vystupy.
-- Graficke vystupy.
-- Zvukove vystupy.
+- Ovládá světelné a zvukové výstupy.
+- Grafické výstupy.
+- Zvukové výstupy.

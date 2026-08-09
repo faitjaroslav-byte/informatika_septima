@@ -1,53 +1,53 @@
-# Kapitola 4 - Cykly a opakovani
+# Kapitola 4 - Cykly a opakování
 
 <div class="lesson-meta">
-<strong>Doporuceny cas:</strong> 8 vyucovacich hodin<br>
-<strong>Vystup kapitoly:</strong> Zak rozpozna opakovani v problemu a pouzije vhodny typ cyklu.
+<strong>Doporučený čas:</strong> 8 vyučovacích hodin<br>
+<strong>Výstup kapitoly:</strong> Žák rozpozná opakování v problému a použije vhodný typ cyklu.
 </div>
 
 ## Motivace
 
-Mnoho programu dela podobnou cinnost opakovane: blika, meri hodnotu, ceka na reakci nebo opakuje hru. Cykly setri praci, ale mohou zpusobit i chyby, treba nekonecne opakovani.
+Mnoho programů dělá podobnou činnost opakovaně: bliká, měří hodnotu, čeká na reakci nebo opakuje hru. Cykly šetří práci, ale mohou způsobit i chyby, třeba nekonečné opakování.
 
-## Co se naucis
+## Co se naučíš
 
-- rozpoznat opakujici se cast postupu,
-- pouzit cyklus s pevnym poctem opakovani,
-- pouzit cyklus opakovany po dobu splneni podminky,
-- vysvetlit riziko nekonecneho opakovani,
-- rozhodnout, co se ma stat pred cyklem, uvnitr cyklu a po cyklu.
+- rozpoznat opakující se část postupu,
+- použít cyklus s pevným počtem opakování,
+- použít cyklus opakovaný po dobu splnění podmínky,
+- vysvětlit riziko nekonečného opakování,
+- rozhodnout, co se má stát před cyklem, uvnitř cyklu a po cyklu.
 
-## Nacrt obsahu
+## Náčrt obsahu
 
-| Typ opakovani | Kdy se hodi |
+| Typ opakování | Kdy se hodí |
 | --- | --- |
-| Opakuj n-krat | Kdyz vime presny pocet opakovani. |
-| Opakuj porad | Kdyz ma zarizeni trvale sledovat okoli. |
-| Opakuj dokud | Kdyz cekame na splneni podminky. |
-| Cyklus s podminkou uvnitr | Kdyz se v kazdem kole muze stat neco jineho. |
+| Opakuj n-krát | Když víme přesný počet opakování. |
+| Opakuj pořád | Když má zařízení trvale sledovat okolí. |
+| Opakuj dokud | Když čekáme na splnění podmínky. |
+| Cyklus s podmínkou uvnitř | Když se v každém kole může stát něco jiného. |
 
-## Ukazka
+## Ukázka
 
-Program, ktery kazdou sekundu zmeri teplotu, potrebuje opakovani. Program, ktery jen jednou zobrazi ikonu, cyklus nepotrebuje.
+Program, který každou sekundu změří teplotu, potřebuje opakování. Program, který jen jednou zobrazí ikonu, cyklus nepotřebuje.
 
-## Prakticky ukol
+## Praktický úkol
 
-Navrhni algoritmus minutky. Urcete, jak se nastavi cas, co se opakuje behem odpocitavani a co se stane po jeho dokonceni.
+Navrhni algoritmus minutky. Určete, jak se nastaví čas, co se opakuje během odpočítávání a co se stane po jeho dokončení.
 
-## Tahak
+## Tahák
 
-- Cyklus musi mit jasny smysl.
-- U podmineneho opakovani je potreba vedet, kdy se cyklus zastavi.
-- Nekonecny cyklus neni vzdy chyba; u zarizeni sledujiciho okoli muze byt zamerem.
+- Cyklus musí mít jasný smysl.
+- U podmíněného opakování je potřeba vědět, kdy se cyklus zastaví.
+- Nekonečný cyklus není vždy chyba; u zařízení sledujícího okolí může být záměrem.
 
-## Co uz umim
+## Co už umím
 
-- Umim najit cast algoritmu, ktera se opakuje.
-- Umim vybrat vhodny cyklus.
-- Umim vysvetlit, kdy je nekonecne opakovani problem.
+- Umím najít část algoritmu, která se opakuje.
+- Umím vybrat vhodný cyklus.
+- Umím vysvětlit, kdy je nekonečné opakování problém.
 
-## Navaznost na SVP
+## Návaznost na ŠVP
 
-- Programove konstrukce - cykly.
-- Rozpozna nekonecne opakovani.
-- Sestavuje algoritmy pro reseni konkretnich uloh.
+- Programové konstrukce - cykly.
+- Rozpozná nekonečné opakování.
+- Sestavuje algoritmy pro řešení konkrétních úloh.

@@ -1,48 +1,48 @@
-# Kapitola 7 - Reakce na uzivatele a okoli
+# Kapitola 7 - Reakce na uživatele a okolí
 
 <div class="lesson-meta">
-<strong>Doporuceny cas:</strong> 8 vyucovacich hodin<br>
-<strong>Vystup kapitoly:</strong> Zak vytvori program, ktery reaguje na podnety od uzivatele nebo okolniho prostredi.
+<strong>Doporučený čas:</strong> 8 vyučovacích hodin<br>
+<strong>Výstup kapitoly:</strong> Žák vytvoří program, který reaguje na podněty od uživatele nebo okolního prostředí.
 </div>
 
 ## Motivace
 
-Program neni izolovany. U Micro:bitu muze reagovat na tlacitka, nakloneni, zatreseni, svetlo, teplotu nebo smer. Tim se z programu stava jednoduche interaktivni zarizeni.
+Program není izolovaný. U Micro:bitu může reagovat na tlačítka, naklonění, zatřesení, světlo, teplotu nebo směr. Tím se z programu stává jednoduché interaktivní zařízení.
 
-## Co se naucis
+## Co se naučíš
 
-- rozlisit udalost a trvale sledovanou hodnotu,
-- reagovat na tlacitka a gesta,
-- cist hodnoty z okolniho prostredi,
-- spojit vstup s vhodnym vystupem,
-- navrhnout program, ktery se chova predvidatelne.
+- rozlišit událost a trvale sledovanou hodnotu,
+- reagovat na tlačítka a gesta,
+- číst hodnoty z okolního prostředí,
+- spojit vstup s vhodným výstupem,
+- navrhnout program, který se chová předvídatelně.
 
-## Nacrt obsahu
+## Náčrt obsahu
 
-| Podnet | Mozna reakce |
+| Podnět | Možná reakce |
 | --- | --- |
-| Tlacitko A nebo B | Volba rezimu, potvrzeni, odpoved. |
-| Zatreseni | Hod kostkou, alarm, spusteni akce. |
-| Nakloneni | Ovladani hry nebo ukazatele. |
-| Svetlo | Automaticka reakce na tmu. |
-| Teplota | Signalizace prekroceni hranice. |
+| Tlačítko A nebo B | Volba režimu, potvrzení, odpověď. |
+| Zatřesení | Hod kostkou, alarm, spuštění akce. |
+| Naklonění | Ovládání hry nebo ukazatele. |
+| Světlo | Automatická reakce na tmu. |
+| Teplota | Signalizace překročení hranice. |
 
-## Prakticky ukol
+## Praktický úkol
 
-Navrhni a vytvor jednoduchy "rozhodovac". Po zatreseni vybere jednu z moznosti, po stisku tlacitka ukaze napovedu nebo pravidla.
+Navrhni a vytvoř jednoduchý „rozhodovač“. Po zatřesení vybere jednu z možností, po stisku tlačítka ukáže nápovědu nebo pravidla.
 
-## Tahak
+## Tahák
 
-Udalost je jednorazovy podnet, treba stisk tlacitka. Sledovana hodnota se muze menit porad, treba teplota nebo osvetleni.
+Událost je jednorázový podnět, třeba stisk tlačítka. Sledovaná hodnota se může měnit pořád, třeba teplota nebo osvětlení.
 
-## Co uz umim
+## Co už umím
 
-- Umim naprogramovat reakci na tlacitko.
-- Umim pouzit gesto nebo hodnotu z okoli jako vstup.
-- Umim vysvetlit, kdy je vhodna udalost a kdy opakovane mereni.
+- Umím naprogramovat reakci na tlačítko.
+- Umím použít gesto nebo hodnotu z okolí jako vstup.
+- Umím vysvětlit, kdy je vhodná událost a kdy opakované měření.
 
-## Navaznost na SVP
+## Návaznost na ŠVP
 
-- Reakce na podnety od uzivatele.
-- Reakce na podnety od okolniho prostredi.
-- Vytvori program, ktery zpracuje informace z okolniho sveta.
+- Reakce na podněty od uživatele.
+- Reakce na podněty od okolního prostředí.
+- Vytvoří program, který zpracuje informace z okolního světa.

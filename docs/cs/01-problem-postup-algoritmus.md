@@ -1,58 +1,58 @@
-# Kapitola 1 - Problem, postup a algoritmus
+# Kapitola 1 - Problém, postup a algoritmus
 
 <div class="lesson-meta">
-<strong>Doporuceny cas:</strong> 6 vyucovacich hodin<br>
-<strong>Vystup kapitoly:</strong> Zak vysvetli, co je algoritmus, a rozhodne, zda je dany postup opravdu algoritmem.
+<strong>Doporučený čas:</strong> 6 vyučovacích hodin<br>
+<strong>Výstup kapitoly:</strong> Žák vysvětlí, co je algoritmus, a rozhodne, zda je daný postup opravdu algoritmem.
 </div>
 
 ## Motivace
 
-Nez zacneme programovat, musime vedet, co vlastne resime. Dobry program nevznika tim, ze nahodne skladame bloky za sebe. Vznika z dobre popsaneho postupu, ktery ma jasny cil, zacatek, konec a podminky, za kterych funguje.
+Než začneme programovat, musíme vědět, co vlastně řešíme. Dobrý program nevzniká tím, že náhodně skládáme bloky za sebe. Vzniká z dobře popsaného postupu, který má jasný cíl, začátek, konec a podmínky, za kterých funguje.
 
-## Co se naucis
+## Co se naučíš
 
-- rozlisit problem, postup a algoritmus,
-- popsat zadani ulohy, vstup a vystup,
-- vysvetlit zakladni vlastnosti algoritmu,
-- poznat postup, ktery je nejednoznacny nebo neproveditelny,
-- urcit, pro jake vstupy algoritmus funguje.
+- rozlišit problém, postup a algoritmus,
+- popsat zadání úlohy, vstup a výstup,
+- vysvětlit základní vlastnosti algoritmu,
+- poznat postup, který je nejednoznačný nebo neproveditelný,
+- určit, pro jaké vstupy algoritmus funguje.
 
-## Nacrt obsahu
+## Náčrt obsahu
 
-| Tema | Smysl |
+| Téma | Smysl |
 | --- | --- |
-| Problem a cil | Zak pojmenuje, ceho ma byt dosazeno. |
-| Vstup a vystup | Zak rozpozna, s cim algoritmus zacina a co ma dodat. |
-| Konecnost a jednoznacnost | Zak odhali postup, ktery se neda spolehlive provest. |
-| Spravnost | Zak overi, zda postup dava ocekavany vysledek. |
-| Algoritmicky resitelne ulohy | Zak rozhodne, zda je problem vhodny pro presny postup. |
+| Problém a cíl | Žák pojmenuje, čeho má být dosaženo. |
+| Vstup a výstup | Žák rozpozná, s čím algoritmus začíná a co má dodat. |
+| Konečnost a jednoznačnost | Žák odhalí postup, který se nedá spolehlivě provést. |
+| Správnost | Žák ověří, zda postup dává očekávaný výsledek. |
+| Algoritmicky řešitelné úlohy | Žák rozhodne, zda je problém vhodný pro přesný postup. |
 
-## Ukazka
+## Ukázka
 
-Postup "udelej si dobry caj" neni dobry algoritmus, protoze neni jasne, co znamena dobry. Postup "ohrej 250 ml vody na 90 stupnu, vloz sacek caje na 3 minuty a potom jej vyjmi" je presnejsi, ale stale zavisi na tom, zda mame meric teploty a casovac.
+Postup „udělej si dobrý čaj“ není dobrý algoritmus, protože není jasné, co znamená dobrý. Postup „ohřej 250 ml vody na 90 stupňů, vlož sáček čaje na 3 minuty a potom jej vyjmi“ je přesnější, ale stále závisí na tom, zda máme měřič teploty a časovač.
 
-## Prakticky ukol
+## Praktický úkol
 
-Vyber beznou cinnost ze skoly nebo domova a zapis ji jako algoritmus. Potom si ve dvojici overte, zda je postup jednoznacny, konecny a proveditelny.
+Vyber běžnou činnost ze školy nebo domova a zapiš ji jako algoritmus. Potom si ve dvojici ověřte, zda je postup jednoznačný, konečný a proveditelný.
 
-## Tahak
+## Tahák
 
-| Pojem | Strucne vysvetleni |
+| Pojem | Stručné vysvětlení |
 | --- | --- |
-| Problem | Situace, kterou chceme vyresit. |
-| Algoritmus | Presny a konecny postup vedouci k reseni. |
-| Vstup | Udaje nebo stav, ze kterych postup vychazi. |
-| Vystup | Vysledek, ktery ma postup dodat. |
-| Podminka reseni | Omezeni, za kterych postup funguje. |
+| Problém | Situace, kterou chceme vyřešit. |
+| Algoritmus | Přesný a konečný postup vedoucí k řešení. |
+| Vstup | Údaje nebo stav, ze kterých postup vychází. |
+| Výstup | Výsledek, který má postup dodat. |
+| Podmínka řešení | Omezení, za kterých postup funguje. |
 
-## Co uz umim
+## Co už umím
 
-- Umim vysvetlit rozdil mezi postupem a algoritmem.
-- Umim u jednoduche ulohy urcit vstup a vystup.
-- Umim najit misto, kde je postup nepresny.
+- Umím vysvětlit rozdíl mezi postupem a algoritmem.
+- Umím u jednoduché úlohy určit vstup a výstup.
+- Umím najít místo, kde je postup nepřesný.
 
-## Navaznost na SVP
+## Návaznost na ŠVP
 
-- Vysvetli dany algoritmus nebo program.
-- Urci, zda je dany postup algoritmem.
-- Charakterizuje vstupy, pro nez dany algoritmus funguje.
+- Vysvětlí daný algoritmus nebo program.
+- Určí, zda je daný postup algoritmem.
+- Charakterizuje vstupy, pro něž daný algoritmus funguje.

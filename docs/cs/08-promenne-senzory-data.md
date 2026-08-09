@@ -1,48 +1,48 @@
-# Kapitola 8 - Promenne, senzory a data
+# Kapitola 8 - Proměnné, senzory a data
 
 <div class="lesson-meta">
-<strong>Doporuceny cas:</strong> 8 vyucovacich hodin<br>
-<strong>Vystup kapitoly:</strong> Zak pouzije promenne k uchovani a zpracovani dat ze senzoru.
+<strong>Doporučený čas:</strong> 8 vyučovacích hodin<br>
+<strong>Výstup kapitoly:</strong> Žák použije proměnné k uchování a zpracování dat ze senzoru.
 </div>
 
 ## Motivace
 
-Kdyz program potrebuje neco pamatovat, pouzije promennou. Muze si ulozit pocet bodu, posledni namerenou teplotu, nejvyssi hodnotu nebo zvoleny rezim. Promenne umoznuji, aby program nebyl jen okamzitou reakci, ale pracoval s historii a stavem.
+Když program potřebuje něco pamatovat, použije proměnnou. Může si uložit počet bodů, poslední naměřenou teplotu, nejvyšší hodnotu nebo zvolený režim. Proměnné umožňují, aby program nebyl jen okamžitou reakcí, ale pracoval s historií a stavem.
 
-## Co se naucis
+## Co se naučíš
 
-- vysvetlit, k cemu slouzi promenna,
-- ulozit hodnotu ze senzoru,
-- porovnat hodnotu s hranici,
-- zmenit hodnotu promenne v prubehu programu,
-- pouzit data k rozhodnuti programu.
+- vysvětlit, k čemu slouží proměnná,
+- uložit hodnotu ze senzoru,
+- porovnat hodnotu s hranicí,
+- změnit hodnotu proměnné v průběhu programu,
+- použít data k rozhodnutí programu.
 
-## Nacrt obsahu
+## Náčrt obsahu
 
-| Data | Priklad pouziti |
+| Data | Příklad použití |
 | --- | --- |
-| Teplota | Upozorneni pri prekroceni hranice. |
-| Osvetleni | Automaticky nocni rezim. |
-| Magneticke pole | Jednoduchý detektor zmeny. |
-| Azimut | Kompas nebo orientacni hra. |
-| Pocitadlo | Body, pocet pokusu, pocet udalosti. |
+| Teplota | Upozornění při překročení hranice. |
+| Osvětlení | Automatický noční režim. |
+| Magnetické pole | Jednoduchý detektor změny. |
+| Azimut | Kompas nebo orientační hra. |
+| Počítadlo | Body, počet pokusů, počet událostí. |
 
-## Prakticky ukol
+## Praktický úkol
 
-Vytvor merici program. Micro:bit prubezne sleduje vybranou hodnotu, uklada ji do promenne a podle nastavene hranice zobrazi stav "OK" nebo "POZOR".
+Vytvoř měřicí program. Micro:bit průběžně sleduje vybranou hodnotu, ukládá ji do proměnné a podle nastavené hranice zobrazí stav „OK“ nebo „POZOR“.
 
-## Tahak
+## Tahák
 
-Promenna je pojmenovane misto pro hodnotu, ktera se muze behem programu menit. Dobry nazev promenne pomaha pochopit, co hodnota znamena.
+Proměnná je pojmenované místo pro hodnotu, která se může během programu měnit. Dobrý název proměnné pomáhá pochopit, co hodnota znamená.
 
-## Co uz umim
+## Co už umím
 
-- Umim vytvorit promennou.
-- Umim ulozit hodnotu ze senzoru.
-- Umim pouzit hodnotu promenne v podmince.
+- Umím vytvořit proměnnou.
+- Umím uložit hodnotu ze senzoru.
+- Umím použít hodnotu proměnné v podmínce.
 
-## Navaznost na SVP
+## Návaznost na ŠVP
 
-- Pouzije promenne pro uchovani a zpracovani dat ze senzoru.
-- Teplota, osvetleni, magneticke pole, azimut.
-- Vyresi problem programem zpracovavajicim data ze senzoru k vystupum.
+- Použije proměnné pro uchování a zpracování dat ze senzoru.
+- Teplota, osvětlení, magnetické pole, azimut.
+- Vyřeší problém programem zpracovávajícím data ze senzoru k výstupům.

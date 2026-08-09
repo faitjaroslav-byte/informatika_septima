@@ -1,48 +1,48 @@
-# Kapitola 3 - Vstupy, vystupy a podminky
+# Kapitola 3 - Vstupy, výstupy a podmínky
 
 <div class="lesson-meta">
-<strong>Doporuceny cas:</strong> 8 vyucovacich hodin<br>
-<strong>Vystup kapitoly:</strong> Zak navrhne algoritmus, ktery ma jasne vstupy, vystupy a rozhodovani podle podminek.
+<strong>Doporučený čas:</strong> 8 vyučovacích hodin<br>
+<strong>Výstup kapitoly:</strong> Žák navrhne algoritmus, který má jasné vstupy, výstupy a rozhodování podle podmínek.
 </div>
 
 ## Motivace
 
-Program reaguje na situace. Nekdy rozhoduje podle stisknuteho tlacitka, jindy podle teploty, svetla nebo nahodne hodnoty. Aby program delal to, co chceme, musime presne popsat, co vstup znamena a jaka reakce ma nasledovat.
+Program reaguje na situace. Někdy rozhoduje podle stisknutého tlačítka, jindy podle teploty, světla nebo náhodné hodnoty. Aby program dělal to, co chceme, musíme přesně popsat, co vstup znamená a jaká reakce má následovat.
 
-## Co se naucis
+## Co se naučíš
 
-- rozlisit vstup od vystupu,
-- formulovat jednoduchou a slozenou podminku,
-- navrhnout vetveni programu,
-- rozpoznat nemoznou nebo nejasnou podminku,
-- popsat testovaci vstupy pro overeni reseni.
+- rozlišit vstup od výstupu,
+- formulovat jednoduchou a složenou podmínku,
+- navrhnout větvení programu,
+- rozpoznat nemožnou nebo nejasnou podmínku,
+- popsat testovací vstupy pro ověření řešení.
 
-## Nacrt obsahu
+## Náčrt obsahu
 
-| Tema | Priklad |
+| Téma | Příklad |
 | --- | --- |
-| Vstup | Stisk tlacitka A, teplota, nahodne cislo. |
-| Vystup | Ikona na LED matici, zvuk, zprava druhemu Micro:bitu. |
-| Jednoducha podminka | Jestli je teplota vyssi nez 25 C. |
-| Slozena podminka | Jestli je stisknuto A a zaroven je tma. |
-| Testovaci pripady | Hodnota pod hranici, na hranici a nad hranici. |
+| Vstup | Stisk tlačítka A, teplota, náhodné číslo. |
+| Výstup | Ikona na LED matici, zvuk, zpráva druhému Micro:bitu. |
+| Jednoduchá podmínka | Jestli je teplota vyšší než 25 C. |
+| Složená podmínka | Jestli je stisknuto A a zároveň je tma. |
+| Testovací případy | Hodnota pod hranicí, na hranici a nad hranicí. |
 
-## Prakticky ukol
+## Praktický úkol
 
-Navrhni algoritmus "chytry semafor pro chodce". Urcete vstupy, vystupy, podminky a situace, ktere je potreba otestovat.
+Navrhni algoritmus „chytrý semafor pro chodce“. Určete vstupy, výstupy, podmínky a situace, které je potřeba otestovat.
 
-## Tahak
+## Tahák
 
-Podminka musi byt rozhodnutelna. Veta "jestli je hezky" neni pro program dobra podminka. Veta "jestli je uroven svetla vyssi nez 100" uz rozhodnutelna je.
+Podmínka musí být rozhodnutelná. Věta „jestli je hezky“ není pro program dobrá podmínka. Věta „jestli je úroveň světla vyšší než 100“ už rozhodnutelná je.
 
-## Co uz umim
+## Co už umím
 
-- Umim pojmenovat vstupy a vystupy algoritmu.
-- Umim zapsat vetveni `kdyz - jinak`.
-- Umim navrhnout vstupy, na kterych reseni otestuji.
+- Umím pojmenovat vstupy a výstupy algoritmu.
+- Umím zapsat větvení `když - jinak`.
+- Umím navrhnout vstupy, na kterých řešení otestuji.
 
-## Navaznost na SVP
+## Návaznost na ŠVP
 
-- Zadani ulohy, vstup, vystup a podminky reseni.
-- Programove konstrukce - podminky.
-- Rozpozna problematicka mista postupu nebo jeho zapisu.
+- Zadání úlohy, vstup, výstup a podmínky řešení.
+- Programové konstrukce - podmínky.
+- Rozpozná problematická místa postupu nebo jeho zápisu.

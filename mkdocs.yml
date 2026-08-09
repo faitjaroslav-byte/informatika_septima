@@ -1,5 +1,5 @@
 site_name: Informatika septima
-site_description: Ucebnice informatiky pro septimu / 3. rocnik gymnazia
+site_description: Učebnice informatiky pro septimu / 3. ročník gymnázia
 site_author: G+SOS Rokycany
 
 theme:
@@ -11,13 +11,13 @@ theme:
       accent: teal
       toggle:
         icon: material/weather-night
-        name: Prepnout do tmaveho rezimu
+        name: Přepnout do tmavého režimu
     - scheme: slate
       primary: blue
       accent: teal
       toggle:
         icon: material/weather-sunny
-        name: Prepnout do svetleho rezimu
+        name: Přepnout do světlého režimu
   features:
     - navigation.sections
     - navigation.top
@@ -40,13 +40,13 @@ markdown_extensions:
 nav:
   - Uvod: index.md
   - Kapitoly:
-      - "1. Problem, postup a algoritmus": cs/01-problem-postup-algoritmus.md
-      - "2. Zapis algoritmu": cs/02-zapis-algoritmu.md
-      - "3. Vstupy, vystupy a podminky": cs/03-vstupy-vystupy-podminky.md
-      - "4. Cykly a opakovani": cs/04-cykly-opakovani.md
-      - "5. Prvni programy pro Micro:bit": cs/05-prvni-programy-microbit.md
-      - "6. Svetelne a zvukove vystupy": cs/06-svetelne-zvukove-vystupy.md
-      - "7. Reakce na uzivatele a okoli": cs/07-reakce-uzivatele-okoli.md
-      - "8. Promenne, senzory a data": cs/08-promenne-senzory-data.md
-      - "9. Testovani a ladeni programu": cs/09-testovani-ladeni.md
-      - "10. Komunikace a zaverecny projekt": cs/10-komunikace-projekt.md
+      - "1. Problém, postup a algoritmus": cs/01-problem-postup-algoritmus.md
+      - "2. Zápis algoritmu": cs/02-zapis-algoritmu.md
+      - "3. Vstupy, výstupy a podmínky": cs/03-vstupy-vystupy-podminky.md
+      - "4. Cykly a opakování": cs/04-cykly-opakovani.md
+      - "5. První programy pro Micro:bit": cs/05-prvni-programy-microbit.md
+      - "6. Světelné a zvukové výstupy": cs/06-svetelne-zvukove-vystupy.md
+      - "7. Reakce na uživatele a okolí": cs/07-reakce-uzivatele-okoli.md
+      - "8. Proměnné, senzory a data": cs/08-promenne-senzory-data.md
+      - "9. Testování a ladění programu": cs/09-testovani-ladeni.md
+      - "10. Komunikace a závěrečný projekt": cs/10-komunikace-projekt.md

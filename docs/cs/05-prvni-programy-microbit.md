@@ -1,50 +1,50 @@
-# Kapitola 5 - Prvni programy pro Micro:bit
+# Kapitola 5 - První programy pro Micro:bit
 
 <div class="lesson-meta">
-<strong>Doporuceny cas:</strong> 8 vyucovacich hodin<br>
-<strong>Vystup kapitoly:</strong> Zak vytvori jednoduchy program pro Micro:bit, nahraje jej do desky a otestuje jeho funkcnost.
+<strong>Doporučený čas:</strong> 8 vyučovacích hodin<br>
+<strong>Výstup kapitoly:</strong> Žák vytvoří jednoduchý program pro Micro:bit, nahraje jej do desky a otestuje jeho funkčnost.
 </div>
 
 ## Motivace
 
-Micro:bit nam dovoli rychle overit, jestli algoritmus funguje i mimo obrazovku. Program muze reagovat na tlacitka, pohyb, svetlo nebo teplotu a odpovidat obrazkem, zvukem nebo zpravou.
+Micro:bit nám dovolí rychle ověřit, jestli algoritmus funguje i mimo obrazovku. Program může reagovat na tlačítka, pohyb, světlo nebo teplotu a odpovídat obrázkem, zvukem nebo zprávou.
 
-## Co se naucis
+## Co se naučíš
 
-- orientovat se v programovacim prostredi pro Micro:bit,
-- vytvorit prvni program,
-- nahrat program do desky,
-- spustit program v simulatoru i na skutecnem zarizeni,
-- popsat rozdil mezi navrhem, programem a testem.
+- orientovat se v programovacím prostředí pro Micro:bit,
+- vytvořit první program,
+- nahrát program do desky,
+- spustit program v simulátoru i na skutečném zařízení,
+- popsat rozdíl mezi návrhem, programem a testem.
 
-## Nacrt obsahu
+## Náčrt obsahu
 
-| Tema | Prakticky vystup |
+| Téma | Praktický výstup |
 | --- | --- |
-| Prostredi MakeCode | Zak najde zakladni bloky a spusti simulator. |
-| Program po startu | Deska zobrazi uvodni ikonu nebo text. |
-| Program pri udalosti | Deska reaguje na stisk tlacitka. |
-| Nahrani do desky | Zak otestuje program na realnem Micro:bitu. |
-| Prvni ladeni | Zak opravi program, ktery dela neco jineho nez zadani. |
+| Prostředí MakeCode | Žák najde základní bloky a spustí simulátor. |
+| Program po startu | Deska zobrazí úvodní ikonu nebo text. |
+| Program při události | Deska reaguje na stisk tlačítka. |
+| Nahrání do desky | Žák otestuje program na reálném Micro:bitu. |
+| První ladění | Žák opraví program, který dělá něco jiného než zadání. |
 
-## Prakticky ukol
+## Praktický úkol
 
-Vytvor osobni jmenovku. Po spusteni Micro:bit zobrazi iniciály, po stisku tlacitka A ukaze symbol a po stisku B kratkou zpravu.
+Vytvoř osobní jmenovku. Po spuštění Micro:bit zobrazí iniciály, po stisku tlačítka A ukáže symbol a po stisku B krátkou zprávu.
 
-## Tahak
+## Tahák
 
-- Simulator je rychly pro prvni test.
-- Skutecna deska overi chovani v realnem prostredi.
-- Program neni hotovy ve chvili, kdy jde nahrat. Hotovy je az po testu podle zadani.
+- Simulátor je rychlý pro první test.
+- Skutečná deska ověří chování v reálném prostředí.
+- Program není hotový ve chvíli, kdy jde nahrát. Hotový je až po testu podle zadání.
 
-## Co uz umim
+## Co už umím
 
-- Umim vytvorit jednoduchy program pro Micro:bit.
-- Umim program nahrat do desky.
-- Umim vysvetlit, jak jsem overil funkcnost.
+- Umím vytvořit jednoduchý program pro Micro:bit.
+- Umím program nahrát do desky.
+- Umím vysvětlit, jak jsem ověřil funkčnost.
 
-## Navaznost na SVP
+## Návaznost na ŠVP
 
-- Vytvori program pro desku, nahraje jej a otestuje funkcnost.
-- Vyvoj programu, nahrani programu do Micro:bitu, testovani programu.
-- Ladeni programu.
+- Vytvoří program pro desku, nahraje jej a otestuje funkčnost.
+- Vývoj programu, nahrání programu do Micro:bitu, testování programu.
+- Ladění programu.

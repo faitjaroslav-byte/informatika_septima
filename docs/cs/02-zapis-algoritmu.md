@@ -1,37 +1,37 @@
-# Kapitola 2 - Zapis algoritmu
+# Kapitola 2 - Zápis algoritmu
 
 <div class="lesson-meta">
-<strong>Doporuceny cas:</strong> 6 vyucovacich hodin<br>
-<strong>Vystup kapitoly:</strong> Zak zapise stejny algoritmus ruznymi zpusoby a posoudi, ktery zapis je pro danou situaci nejprehlednejsi.
+<strong>Doporučený čas:</strong> 6 vyučovacích hodin<br>
+<strong>Výstup kapitoly:</strong> Žák zapíše stejný algoritmus různými způsoby a posoudí, který zápis je pro danou situaci nejpřehlednější.
 </div>
 
 ## Motivace
 
-Stejny postup lze popsat vetami, tabulkou, diagramem, pseudokodem nebo programem. Dobry zapis pomaha najit chybu driv, nez zacneme programovat.
+Stejný postup lze popsat větami, tabulkou, diagramem, pseudokódem nebo programem. Dobrý zápis pomáhá najít chybu dřív, než začneme programovat.
 
-## Co se naucis
+## Co se naučíš
 
-- zapisovat postup prirozenym jazykem,
-- pouzit jednoduchy vyvojovy diagram,
-- cist a psat jednoduchy pseudokod,
-- porovnat ruzne zapisy podle prehlednosti a jednoznacnosti,
-- prevest jeden zapis algoritmu do jineho.
+- zapisovat postup přirozeným jazykem,
+- použít jednoduchý vývojový diagram,
+- číst a psát jednoduchý pseudokód,
+- porovnat různé zápisy podle přehlednosti a jednoznačnosti,
+- převést jeden zápis algoritmu do jiného.
 
-## Nacrt obsahu
+## Náčrt obsahu
 
-| Zpusob zapisu | Kdy se hodi |
+| Způsob zápisu | Kdy se hodí |
 | --- | --- |
-| Prirozeny jazyk | Pro prvni navrh a vysvetleni cloveku. |
-| Seznam kroku | Pro kratky jednoznacny postup. |
-| Diagram | Pro rozhodovani, vetveni a opakovani. |
-| Pseudokod | Pro prechod mezi slovnim popisem a programem. |
-| Program | Pro spustitelne reseni. |
+| Přirozený jazyk | Pro první návrh a vysvětlení člověku. |
+| Seznam kroků | Pro krátký jednoznačný postup. |
+| Diagram | Pro rozhodování, větvení a opakování. |
+| Pseudokód | Pro přechod mezi slovním popisem a programem. |
+| Program | Pro spustitelné řešení. |
 
-## Ukazka diagramu
+## Ukázka diagramu
 
 ```mermaid
 flowchart TD
-    A[Start] --> B[Zmer teplotu]
+    A[Start] --> B[Změř teplotu]
     B --> C{Je teplota nad 25 C?}
     C -- ano --> D[Zobraz slunce]
     C -- ne --> E[Zobraz vločku]
@@ -39,25 +39,25 @@ flowchart TD
     E --> F
 ```
 
-## Prakticky ukol
+## Praktický úkol
 
-Vezmi algoritmus z prvni kapitoly a prepis jej tremi zpusoby: seznamem kroku, diagramem a pseudokodem. Potom zhodnot, ve kterem zapisu se nejlepe hledaji chyby.
+Vezmi algoritmus z první kapitoly a přepiš jej třemi způsoby: seznamem kroků, diagramem a pseudokódem. Potom zhodnoť, ve kterém zápisu se nejlépe hledají chyby.
 
-## Tahak
+## Tahák
 
-- Prirozeny jazyk je srozumitelny, ale muze byt nepresny.
-- Diagram dobre ukazuje rozhodovani.
-- Pseudokod pomaha premyslet jako programator, ale stale neni vazany na konkretni jazyk.
-- Program musi byt presny podle pravidel prostredi, ve kterem ho spoustime.
+- Přirozený jazyk je srozumitelný, ale může být nepřesný.
+- Diagram dobře ukazuje rozhodování.
+- Pseudokód pomáhá přemýšlet jako programátor, ale stále není vázaný na konkrétní jazyk.
+- Program musí být přesný podle pravidel prostředí, ve kterém ho spouštíme.
 
-## Co uz umim
+## Co už umím
 
-- Umim prevest jednoduchy postup do diagramu.
-- Umim vysvetlit, proc muze byt jeden zapis vhodnejsi nez jiny.
-- Umim najit nejednoznacny krok v zapisu algoritmu.
+- Umím převést jednoduchý postup do diagramu.
+- Umím vysvětlit, proč může být jeden zápis vhodnější než jiný.
+- Umím najít nejednoznačný krok v zápisu algoritmu.
 
-## Navaznost na SVP
+## Návaznost na ŠVP
 
-- Využiva ruzne zpusoby zapisu pracovnich procesu.
-- Ruzne zapisy mezi sebou prevadi.
-- Hodnoti zapisy z hlediska prehlednosti, srozumitelnosti a jednoznacnosti.
+- Využívá různé způsoby zápisu pracovních procesů.
+- Různé zápisy mezi sebou převádí.
+- Hodnotí zápisy z hlediska přehlednosti, srozumitelnosti a jednoznačnosti.

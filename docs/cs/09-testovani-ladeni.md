@@ -1,47 +1,47 @@
-# Kapitola 9 - Testovani a ladeni programu
+# Kapitola 9 - Testování a ladění programu
 
 <div class="lesson-meta">
-<strong>Doporuceny cas:</strong> 6 vyucovacich hodin<br>
-<strong>Vystup kapitoly:</strong> Zak najde chybu v programu, vysvetli jeji pricinu a navrhne opravu.
+<strong>Doporučený čas:</strong> 6 vyučovacích hodin<br>
+<strong>Výstup kapitoly:</strong> Žák najde chybu v programu, vysvětlí její příčinu a navrhne opravu.
 </div>
 
 ## Motivace
 
-Chyba v programu neni ostuda. Je to informace. Dulezite je umet zjistit, kdy program neodpovida zadani, kde chyba vznikla a jak overit, ze oprava opravdu pomohla.
+Chyba v programu není ostuda. Je to informace. Důležité je umět zjistit, kdy program neodpovídá zadání, kde chyba vznikla a jak ověřit, že oprava opravdu pomohla.
 
-## Co se naucis
+## Co se naučíš
 
-- rozlisit syntaktickou, logickou a navrhovou chybu,
-- pripravit testovaci pripady,
-- sledovat chovani programu krok za krokem,
+- rozlišit syntaktickou, logickou a návrhovou chybu,
+- připravit testovací případy,
+- sledovat chování programu krok za krokem,
 - opravit chybu a znovu ji otestovat,
-- navrhnout vylepseni podle vysledku testovani.
+- navrhnout vylepšení podle výsledku testování.
 
-## Nacrt obsahu
+## Náčrt obsahu
 
 | Typ chyby | Jak se projevuje |
 | --- | --- |
-| Chyba zapisu | Program nejde spustit nebo nahrat. |
-| Logicka chyba | Program bezi, ale dava spatny vysledek. |
-| Chyba zadani | Program dela presne to, co je napsano, ale ne to, co bylo zamysleno. |
-| Chyba v testovani | Overili jsme jen snadne pripady a prehledli hranicni situace. |
+| Chyba zápisu | Program nejde spustit nebo nahrát. |
+| Logická chyba | Program běží, ale dává špatný výsledek. |
+| Chyba zadání | Program dělá přesně to, co je napsáno, ale ne to, co bylo zamýšleno. |
+| Chyba v testování | Ověřili jsme jen snadné případy a přehlédli hraniční situace. |
 
-## Prakticky ukol
+## Praktický úkol
 
-Dostanes program s nekolika chybami. Nejdrive zapis, co ma program podle zadani delat. Potom priprav testy, chyby najdi, oprav a popis, jak vis, ze je reseni funkcni.
+Dostaneš program s několika chybami. Nejdříve zapiš, co má program podle zadání dělat. Potom připrav testy, chyby najdi, oprav a popiš, jak víš, že je řešení funkční.
 
-## Tahak
+## Tahák
 
-Test neni jen spusteni programu. Test znamena porovnani skutecneho chovani s ocekavanym chovanim.
+Test není jen spuštění programu. Test znamená porovnání skutečného chování s očekávaným chováním.
 
-## Co uz umim
+## Co už umím
 
-- Umim navrhnout testovaci vstupy.
-- Umim popsat rozdil mezi ocekavanym a skutecnym chovanim.
-- Umim opravit chybu a overit opravu.
+- Umím navrhnout testovací vstupy.
+- Umím popsat rozdíl mezi očekávaným a skutečným chováním.
+- Umím opravit chybu a ověřit opravu.
 
-## Navaznost na SVP
+## Návaznost na ŠVP
 
-- Otestuje spravnost a pouzitelnost sveho reseni.
-- Najde chybu v programu a opravi ji.
-- Navrhne a realizuje potrebna vylepseni.
+- Otestuje správnost a použitelnost svého řešení.
+- Najde chybu v programu a opraví ji.
+- Navrhne a realizuje potřebná vylepšení.
