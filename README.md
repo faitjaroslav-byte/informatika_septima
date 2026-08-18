@@ -22,7 +22,7 @@ Výstup se generuje do složky `site/`.
 
 Projekt je připravený pro nasazení jako statický MkDocs web na Cloudflare Pages.
 
-| Nastaveni | Hodnota |
+| Nastavení | Hodnota |
 | --- | --- |
 | Repository | `faitjaroslav-byte/informatika_septima` |
 | Production branch | `main` |
@@ -30,5 +30,12 @@ Projekt je připravený pro nasazení jako statický MkDocs web na Cloudflare Pa
 | Build output directory | `site` |
 | Root directory | `/` |
 | Python version | `3.12` |
+
+Produkční web je chráněný pomocí Cloudflare Pages Functions middleware. V Cloudflare Pages musí být nastavené proměnné prostředí:
+
+| Proměnná | Význam |
+| --- | --- |
+| `BASIC_USER` | Přihlašovací jméno pro Basic Auth. |
+| `BASIC_PASS` | Heslo pro Basic Auth. |
 
 Cloudflare Pages umí MkDocs buildovat přímo z GitHub repozitáře. Po propojení projektu s repozitářem se při každém pushi do větve `main` automaticky vytvoří nová produkční verze.

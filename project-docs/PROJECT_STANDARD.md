@@ -256,6 +256,7 @@ Repo konvence:
 | `docs/` | publikovaná učebnice |
 | `docs/cs/` | české kapitoly |
 | `docs/assets/stylesheets/extra.css` | sdílené vizuální úpravy |
+| `functions/_middleware.js` | Cloudflare Pages middleware pro Basic Auth ochranu publikovaného webu |
 | `project-docs/` | interní projektová a autorská dokumentace |
 | `resources/` | zdrojové podklady |
 
@@ -266,6 +267,13 @@ Publikace na Cloudflare Pages:
 | Build command | `pip install -r requirements.txt && mkdocs build --strict` |
 | Build output directory | `site` |
 | Root directory | `/` |
+
+Produkční web je chráněný Basic Auth middlewarem v `functions/_middleware.js`. V Cloudflare Pages musí být nastavené proměnné prostředí:
+
+| Proměnná | Význam |
+| --- | --- |
+| `BASIC_USER` | Přihlašovací jméno. |
+| `BASIC_PASS` | Heslo. |
 
 Technické nastavení:
 
