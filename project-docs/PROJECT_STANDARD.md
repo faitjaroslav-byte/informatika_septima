@@ -1,10 +1,10 @@
 # PROJECT STANDARD
 
-**Informatika septima / 3. ročník gymnázia**
+**Informatika 3.AJ - Algoritimizace a Micro:bit**
 
 *Verze 1.1 - autorský standard, obsahový rámec a publikační pravidla pro tuto učebnici*
 
-| Hlavní záměr | Vytvořit moderní webovou učebnici informatiky pro septimu osmiletého gymnázia / 3. ročník čtyřletého gymnázia. Učebnice má být publikovaná v MkDocs Material a obsahově pokrývat základy algoritmizace a programování desky Micro:bit podle ŠVP Moje škola. |
+| Hlavní záměr | Vytvořit moderní webovou učebnici informatiky pro 3.AJ / 3. ročník gymnázia. Učebnice má být publikovaná v MkDocs Material a obsahově pokrývat základy algoritimizace a programování desky Micro:bit podle ŠVP Moje škola. |
 | --- | --- |
 
 | Charakter projektu | Nejde o akademická skripta ani o dokumentaci k Micro:bitu. Výsledkem má být praktická učebnice, která vede žáka od pochopení problému přes zápis algoritmu až k vytvoření, otestování a vylepšení vlastního programu. |

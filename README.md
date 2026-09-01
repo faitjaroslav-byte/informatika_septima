@@ -1,6 +1,6 @@
-# Informatika septima
+# Informatika 3.AJ - Algoritimizace a Micro:bit
 
-Webová učebnice informatiky pro septimu / 3. ročník gymnázia. Kurz je zaměřený na základy algoritmizace a programování desky Micro:bit.
+Webová učebnice informatiky pro 3.AJ / 3. ročník gymnázia. Kurz je zaměřený na základy algoritimizace a programování desky Micro:bit.
 
 ## Lokální spuštění
 

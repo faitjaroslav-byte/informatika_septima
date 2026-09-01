@@ -1,4 +1,4 @@
-# Informatika septima
+# Informatika 3.AJ - Algoritimizace a Micro:bit
 
 <div class="lesson-meta">
 <strong>Rozsah:</strong> 76 vyučovacích hodin<br>
