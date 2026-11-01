@@ -2,6 +2,10 @@
 
 Webová učebnice informatiky pro 3.AJ / 3. ročník gymnázia. Kurz je zaměřený na základy algoritimizace a programování desky Micro:bit.
 
+## Projekty a pracovní listy
+
+Doplňkové dokumenty pro výuku jsou uložené v [teaching-materials/](teaching-materials/README.md). Vánoční show má samostatný pracovní list pro studenty a metodiku pro učitele; miniprojekty obsahují obě části v jednom dokumentu.
+
 ## Lokální spuštění
 
 ```bash

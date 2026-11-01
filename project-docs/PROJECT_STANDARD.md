@@ -259,6 +259,7 @@ Repo konvence:
 | `functions/_middleware.js` | Cloudflare Pages middleware pro Basic Auth ochranu publikovaného webu |
 | `project-docs/` | interní projektová a autorská dokumentace |
 | `resources/` | zdrojové podklady |
+| `teaching-materials/` | doplňkové projekty a pracovní listy v DOCX; studentské a učitelské materiály rozlišuje přehled v `teaching-materials/README.md` |
 
 Publikace na Cloudflare Pages:
 
