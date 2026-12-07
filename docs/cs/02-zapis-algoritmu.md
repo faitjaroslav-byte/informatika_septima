@@ -142,6 +142,13 @@ Potom odpověz:
 - Ve kterém zápisu jsou nejlépe vidět větve rozhodnutí?
 - Který zápis bys použil před programováním v MakeCode?
 
+## Pracovní listy
+
+- [Pracovní list 1 – Procesní a vývojové diagramy](../pracovni-listy/01-procesni-a-vyvojove-diagramy.md)
+- [Pracovní list 2 – Swimlane diagram školního turnaje](../pracovni-listy/02-swimlane-skolni-turnaj.md)
+- [Pracovní list 3 – Swimlane diagram výpůjčky techniky](../pracovni-listy/03-swimlane-vypujcka-techniky.md)
+- [Pracovní list 4 – Swimlane diagram studentské burzy](../pracovni-listy/04-swimlane-studentska-burza.md)
+
 ## Zkus změnit
 
 - Do teplotního algoritmu přidej třetí stav: „příliš chladno“.
